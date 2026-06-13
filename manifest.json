@@ -1,0 +1,11 @@
+{
+  "name": "BackpacksVRFix",
+  "version_number": "1.0.1",
+  "description": "Compatibility patch for Smoothbrain Backpacks and ValheimVR. Keeps equipped backpack inventory attached to ValheimVR wrist inventory while preserving normal crafting station and container behavior",
+  "dependencies": 
+  ["denikson-BepInExPack_Valheim-5.4.2333"],
+  "website_url": "https://github.com/geekstreetstudios/BackpacksVRFix/tree/main",
+  "authors": [
+    "enifleR"
+  ]
+}

@@ -1,0 +1,9 @@
+C:\Users\themu\The Forum\BackpacksVRFix\obj\Release\net472\BackpacksVRFix.csproj.AssemblyReference.cache
+C:\Users\themu\The Forum\BackpacksVRFix\obj\Release\net472\BackpacksVRFix.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\themu\The Forum\BackpacksVRFix\obj\Release\net472\BackpacksVRFix.AssemblyInfoInputs.cache
+C:\Users\themu\The Forum\BackpacksVRFix\obj\Release\net472\BackpacksVRFix.AssemblyInfo.cs
+C:\Users\themu\The Forum\BackpacksVRFix\obj\Release\net472\BackpacksVRFix.csproj.CoreCompileInputs.cache
+C:\Users\themu\The Forum\BackpacksVRFix\bin\Release\net472\BackpacksVRFix.dll
+C:\Users\themu\The Forum\BackpacksVRFix\bin\Release\net472\BackpacksVRFix.pdb
+C:\Users\themu\The Forum\BackpacksVRFix\obj\Release\net472\BackpacksVRFix.dll
+C:\Users\themu\The Forum\BackpacksVRFix\obj\Release\net472\BackpacksVRFix.pdb
